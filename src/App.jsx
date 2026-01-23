@@ -8,6 +8,7 @@ import { useEffect } from 'react'
 const App = () => {
     const  [count,setCount] = useState(0);
     const [theme,setTheme] = useState('light');
+    console.log("hello")
 
     const [shadowConFetti,setShadowConFetti] = useState(false);
 
