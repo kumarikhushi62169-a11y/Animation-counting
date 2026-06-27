@@ -41,7 +41,7 @@ let timer;
 if (shadowConFetti) {
   timer = setTimeout(() => {
 setShadowConFetti(false);
-  },5000)
+  },7000)
 }
 return() => clearTimeout (timer);
   },[shadowConFetti])
